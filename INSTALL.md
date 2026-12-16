@@ -50,6 +50,16 @@ cp commands/debug.md commands/audit.md ~/.claude/commands/
 
 ---
 
+### Development workflow skills
+These have supporting files and refer to each other, so install all of them together, as folders:
+
+```bash
+mkdir -p ~/.claude/skills
+(cd skills && cp -R brainstorming writing-plans using-git-worktrees executing-plans subagent-driven-development dispatching-parallel-agents test-driven-development systematic-debugging verification-before-completion requesting-code-review receiving-code-review finishing-a-development-branch writing-skills ~/.claude/skills/)
+```
+
+---
+
 ## Adding CLAUDE.md Behavioral Guidelines
 
 For best results, also add the behavioral guidelines to your project:

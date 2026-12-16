@@ -61,6 +61,31 @@ These skills fix all three by giving Claude explicit reasoning frameworks before
 
 ---
 
+### Development Workflow (13 skills)
+> From [Superpowers](https://github.com/obra/superpowers) v7.1.0, adapted to run only when you type the command
+
+Typical order: `/brainstorming` → `/writing-plans` → `/executing-plans` or `/subagent-driven-development` → `/finishing-a-development-branch`
+
+| Command | What It Does |
+|---|---|
+| [`/brainstorming`](skills/brainstorming/SKILL.md) | Clarify intent and get a design approved before building |
+| [`/writing-plans`](skills/writing-plans/SKILL.md) | Turn an approved design into small, verifiable tasks |
+| [`/using-git-worktrees`](skills/using-git-worktrees/SKILL.md) | Create an isolated workspace on a new branch |
+| [`/executing-plans`](skills/executing-plans/SKILL.md) | Run a plan inline in the current session, one final review |
+| [`/subagent-driven-development`](skills/subagent-driven-development/SKILL.md) | Run a plan with a fresh subagent and a review per task |
+| [`/dispatching-parallel-agents`](skills/dispatching-parallel-agents/SKILL.md) | Split independent problems across parallel agents |
+| [`/test-driven-development`](skills/test-driven-development/SKILL.md) | Failing test first, then minimal code, then refactor |
+| [`/systematic-debugging`](skills/systematic-debugging/SKILL.md) | 4-phase root-cause investigation before any fix |
+| [`/verification-before-completion`](skills/verification-before-completion/SKILL.md) | No "done" claims without fresh evidence |
+| [`/requesting-code-review`](skills/requesting-code-review/SKILL.md) | Dispatch a reviewer over your changes |
+| [`/receiving-code-review`](skills/receiving-code-review/SKILL.md) | Verify review feedback before acting on it |
+| [`/finishing-a-development-branch`](skills/finishing-a-development-branch/SKILL.md) | Verify, then merge / PR / keep, and clean up |
+| [`/writing-skills`](skills/writing-skills/SKILL.md) | Create and test new skills |
+
+These are multi-file skills, so they install from `skills/`, not `commands/`. See [INSTALL.md](INSTALL.md#development-workflow-skills).
+
+---
+
 ### Design & Web (63 skills)
 > Powered by [Open Design](https://github.com/nexu-io/open-design)
 
@@ -222,6 +247,7 @@ Generates a complete, styled HTML slide deck ready to open in any browser.
 
 - Engineering skills: original work inspired by [Andrej Karpathy's observations](https://x.com/karpathy) on LLM coding pitfalls
 - Codebase understanding: [Understand-Anything](https://github.com/Lum1104/Understand-Anything) by Lum1104
+- Development workflow skills: [Superpowers](https://github.com/obra/superpowers) by Jesse Vincent, MIT ([license](LICENSE-superpowers))
 - Design & web skills: [Open Design](https://github.com/nexu-io/open-design) by nexu-io
 
 ---
