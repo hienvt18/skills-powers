@@ -179,7 +179,7 @@ These are multi-file skills, so they install from `skills/`, not `commands/`. Se
 ### Option 1: Global (recommended) — works in every project
 
 ```bash
-git clone https://github.com/buihuudat/claude-power-skills.git
+git clone https://github.com/hienvt18/skills-powers.git
 cp commands/*.md ~/.claude/commands/
 ```
 
@@ -187,7 +187,7 @@ cp commands/*.md ~/.claude/commands/
 
 ```bash
 mkdir -p .claude/commands
-cp /path/to/claude-power-skills/commands/*.md .claude/commands/
+cp /path/to/skills-powers/commands/*.md .claude/commands/
 ```
 
 Restart Claude Code. All commands are available immediately.

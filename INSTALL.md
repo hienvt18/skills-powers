@@ -3,8 +3,8 @@
 ## Quick Install (30 seconds)
 
 ```bash
-git clone https://github.com/buihuudat/claude-power-skills.git
-cp claude-power-skills/commands/*.md ~/.claude/commands/
+git clone https://github.com/hienvt18/skills-powers.git
+cp skills-powers/commands/*.md ~/.claude/commands/
 ```
 
 Restart Claude Code. Type `/think`, `/debug`, etc.
@@ -37,7 +37,7 @@ Commands at `.claude/commands/` (in your project root) are only available in tha
 
 ```bash
 mkdir -p .claude/commands
-cp /path/to/claude-power-skills/commands/*.md .claude/commands/
+cp /path/to/skills-powers/commands/*.md .claude/commands/
 ```
 
 ### Selective install
@@ -66,10 +66,10 @@ For best results, also add the behavioral guidelines to your project:
 
 ```bash
 # Append to existing CLAUDE.md
-cat /path/to/claude-power-skills/CLAUDE.md >> ./CLAUDE.md
+cat /path/to/skills-powers/CLAUDE.md >> ./CLAUDE.md
 
 # Or copy as new file
-cp /path/to/claude-power-skills/CLAUDE.md ./CLAUDE.md
+cp /path/to/skills-powers/CLAUDE.md ./CLAUDE.md
 ```
 
 ---
@@ -77,7 +77,7 @@ cp /path/to/claude-power-skills/CLAUDE.md ./CLAUDE.md
 ## Updating
 
 ```bash
-cd claude-power-skills
+cd skills-powers
 git pull
 cp commands/*.md ~/.claude/commands/
 ```

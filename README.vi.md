@@ -40,7 +40,7 @@ These skills fix all three by giving Claude explicit reasoning frameworks before
 ### Global (recommended)
 
 ```bash
-git clone https://github.com/buihuudat/claude-power-skills.git
+git clone https://github.com/hienvt18/skills-powers.git
 cp commands/*.md ~/.claude/commands/
 ```
 
@@ -50,7 +50,7 @@ Restart Claude Code and use immediately.
 
 ```bash
 mkdir -p .claude/commands
-cp /path/to/claude-power-skills/commands/*.md .claude/commands/
+cp /path/to/skills-powers/commands/*.md .claude/commands/
 ```
 
 ---
