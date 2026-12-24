@@ -58,6 +58,14 @@ mkdir -p ~/.claude/skills
 (cd skills && cp -R brainstorming writing-plans using-git-worktrees executing-plans subagent-driven-development dispatching-parallel-agents test-driven-development systematic-debugging verification-before-completion requesting-code-review receiving-code-review finishing-a-development-branch writing-skills ~/.claude/skills/)
 ```
 
+### 100x skills
+From [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) 0.2.0 (MIT, see `LICENSE-100x`). They need the `100x` command line tool, Node 22+ and git. Install the tool with the checksummed commands in [its install guide](https://github.com/DeadInternetStudios/100x-engineer-skill/blob/v0.2.0/docs/install.md#install-a-pinned-release), but leave out `100x install` if you want the skills in one project only:
+
+```bash
+mkdir -p /path/to/project/.claude/skills
+for s in "$PWD"/skills/100x* "$PWD"/skills/unslop-text; do ln -s "$s" /path/to/project/.claude/skills/; done
+```
+
 ---
 
 ## Adding CLAUDE.md Behavioral Guidelines
